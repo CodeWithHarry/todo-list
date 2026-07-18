@@ -103,6 +103,11 @@ h1 {
     animation: slideInLeft 0.7s ease-out;
 }
 
+.list-heading {
+    margin:auto;
+    padding:auto;
+}
+
 .input-container {
     display: flex;
     gap: 10px;
