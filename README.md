@@ -4,13 +4,17 @@ A simple, elegant, and interactive todo list web application built with HTML, CS
 
 ## Features
 
-- ✅ **Add Tasks** - Easily add new tasks to your todo list
-- ✅ **Mark Complete** - Check off completed tasks with a single click
-- 🗑️ **Delete Tasks** - Remove tasks you no longer need
-- 📊 **Live Statistics** - View total, completed, and remaining tasks at a glance
-- 💾 **Local Storage** - Your tasks are automatically saved to browser storage and persist between sessions
-- 📱 **Responsive Design** - Works seamlessly on desktop and mobile devices
-- 🎨 **Modern UI** - Beautiful gradient theme with smooth animations
+- ✅ **Add Tasks** - Easily add new tasks
+- ✅ **Mark Complete** - Mark tasks as completed
+- 🗑️ **Delete Tasks** - Remove unwanted tasks
+- 📊 **Live Statistics** - Track total, completed, and remaining tasks
+- 💾 **Local Storage** - Automatically save tasks in browser storage
+- 📱 **Responsive Design** - Works on desktop and mobile devices
+- 🎨 **Modern UI** - Beautiful design with smooth animations
+- 🧹 **Clear Completed** - Remove all completed tasks at once
+- 📥 **Import Tasks** - Import tasks from JSON files
+- 📤 **Export Tasks** - Export tasks as JSON files
+- 🌙 **Dark/Light Mode** - Switch between dark and light themes
 
 ## Getting Started
 
@@ -94,16 +98,15 @@ Feel free to delete these and add your own tasks!
 - **Clear Data**: Open browser DevTools (F12) → Application → Local Storage → Remove 'todos' entry to reset
 - **Export Data**: Your data is stored as JSON in browser storage - you can backup or migrate it anytime
 
-## Future Enhancements
-
+## Future Enhancements.
 Potential improvements for this application:
+
 - Priority levels (high, medium, low)
 - Due dates and reminders
 - Task categories/tags
-- Dark mode toggle
 - Drag-and-drop reordering
 - Cloud sync functionality
-- Export to JSON or CSV
+- Export to CSV
 
 ## License
 
